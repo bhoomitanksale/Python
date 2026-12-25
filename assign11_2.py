@@ -1,6 +1,7 @@
-no = int(input("Enter a no:"))
-
+no = input("Enter the no:")
 count = 0
-if (no != 0):
-    for i in range(len(no)):
-        count = count + i 
+for i in no:
+    count += 1
+
+print("The count is:", count)
+
